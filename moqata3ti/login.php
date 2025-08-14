@@ -1,0 +1,20 @@
+<?php
+include('includes/conn.php');
+?>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تسجيل الدخول</title>
+</head>
+<body>
+    <h2>تسجيل الدخول</h2>
+    <form method="POST" action="">
+        <label>البريد الإلكتروني:</label><br>
+        <input type="email" name="email" required><br><br>
+        <label>كلمة المرور:</label><br>
+        <input type="password" name="password" required><br><br>
+        <button type="submit">دخول</button>
+    </form>
+</body>
+</html>
